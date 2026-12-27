@@ -1,24 +1,143 @@
 {
-  "last_updated": "2026-12-26T21:22:14.089196+00:00",
+  "last_updated": "2026-12-27T12:56:31.476807+00:00",
   "stats": {
     "last_7_days": {
       "days": 7,
-      "runs_with_data": 3,
-      "total_workflow_runs": 39,
-      "total_success": 36,
-      "total_failure": 3,
-      "success_rate": 92.3
+      "runs_with_data": 4,
+      "total_workflow_runs": 53,
+      "total_success": 48,
+      "total_failure": 5,
+      "success_rate": 90.6
     },
     "last_30_days": {
-      "days": 9,
-      "runs_with_data": 3,
-      "total_workflow_runs": 39,
-      "total_success": 36,
-      "total_failure": 3,
-      "success_rate": 92.3
+      "days": 10,
+      "runs_with_data": 4,
+      "total_workflow_runs": 53,
+      "total_success": 48,
+      "total_failure": 5,
+      "success_rate": 90.6
     }
   },
   "history": [
+    {
+      "date": "2026-12-27",
+      "orchestrator_ran": true,
+      "orchestrator_status": "pending",
+      "orchestrator_url": "https://github.com/jfncs/rl/actions/runs/52111342598",
+      "orchestrator_run_id": 52111342598,
+      "workflows": {
+        "test-linux.yml": {
+          "status": "skipped",
+          "conclusion": "skipped",
+          "url": "https://github.com/jfncs/rl/actions/runs/52111342598/job/161134903634",
+          "display_name": "Linux Tests"
+        },
+        "test-linux-llm.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jfncs/rl/actions/runs/52111342598/job/161134905052",
+          "display_name": "LLM Tests"
+        },
+        "test-linux-habitat.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jfncs/rl/actions/runs/52111342598/job/161134903967",
+          "display_name": "Habitat Tests"
+        },
+        "test-linux-tutorials.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jfncs/rl/actions/runs/52111342598/job/161134905018",
+          "display_name": "Tutorials Tests"
+        },
+        "test-linux-examples.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jfncs/rl/actions/runs/52111342598/job/161134903524",
+          "display_name": "Examples Tests"
+        },
+        "test-linux-sota.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jfncs/rl/actions/runs/52111342598/job/161134904156",
+          "display_name": "SOTA Tests"
+        },
+        "test-linux-libs.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jfncs/rl/actions/runs/52111342598/job/161134902509",
+          "display_name": "Libs Tests"
+        },
+        "test-windows-optdepts.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jfncs/rl/actions/runs/52111342598/job/161134905916",
+          "display_name": "Windows Tests"
+        },
+        "lint.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jfncs/rl/actions/runs/52111342598/job/161134904110",
+          "display_name": "Lint"
+        },
+        "docs.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jfncs/rl/actions/runs/52111342598/job/161134905008",
+          "display_name": "Documentation"
+        },
+        "benchmarks.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jfncs/rl/actions/runs/52111342598/job/161134902066",
+          "display_name": "Benchmarks"
+        },
+        "validate-test-partitioning.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jfncs/rl/actions/runs/52111342598/job/161134901490",
+          "display_name": "Test Partitioning"
+        },
+        "nightly_build.yml": {
+          "status": "skipped",
+          "conclusion": "skipped",
+          "url": "https://github.com/jfncs/rl/actions/runs/52111342598/job/161134902178",
+          "display_name": "Nightly Build"
+        },
+        "build-wheels-linux.yml": {
+          "status": "failure",
+          "conclusion": "failure",
+          "url": "https://github.com/jfncs/rl/actions/runs/52111342598/job/161134902847",
+          "display_name": "Wheels (Linux)"
+        },
+        "build-wheels-m1.yml": {
+          "status": "failure",
+          "conclusion": "failure",
+          "url": "https://github.com/jfncs/rl/actions/runs/52111342598/job/161135492593",
+          "display_name": "Wheels (M1)"
+        },
+        "build-wheels-windows.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jfncs/rl/actions/runs/52111342598/job/161135968192",
+          "display_name": "Wheels (Windows)"
+        },
+        "build-wheels-aarch64-linux.yml": {
+          "status": "skipped",
+          "conclusion": null,
+          "url": null,
+          "display_name": "Wheels (Aarch64)"
+        }
+      },
+      "summary": {
+        "total": 17,
+        "success": 12,
+        "failure": 2,
+        "skipped": 3,
+        "other": 0,
+        "success_rate": 85.7
+      }
+    },
     {
       "date": "2026-12-26",
       "orchestrator_ran": true,
